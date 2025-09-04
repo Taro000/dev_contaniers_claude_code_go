@@ -1,0 +1,7 @@
+{
+  "name": "DevContainerClaudeCode",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "root"
+}
