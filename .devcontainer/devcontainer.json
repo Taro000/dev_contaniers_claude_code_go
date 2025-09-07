@@ -2,6 +2,10 @@
   "name": "DevContainerClaudeCode",
   "dockerFile": "Dockerfile",
   "context": "..",
-  "workspaceFolder": "/workspace",
-  "remoteUser": "root"
+  "workspaceFolder": "/workspaces/dev_con_claude",
+  "remoteUser": "root",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  }
 }
